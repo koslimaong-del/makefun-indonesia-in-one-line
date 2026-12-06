@@ -10,11 +10,12 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-rainaaprilia-indonesia
 
 ## The line
 
-> Come for sunrise over Bromo's sea of sand, stay for rendang in Padang, and leave knowing that in Indonesia, strangers feed you like family before they've even learned your name.
+> One plate of nasi goreng from a cart with no name in Bandung at 2 a.m. will ruin every fried rice you ever eat again — book the flight, thank me later.
 
-177 characters, one line. A vivid picture in three beats — Bromo at sunrise,
-rendang in Padang, and the hospitality that turns strangers into family —
-built to make someone who has never been there want to book a flight.
+151 characters, one line. One concrete taste memory — a nameless cart, Bandung,
+2 a.m. — with a claim bold enough to dare the reader to test it, and a direct
+push to book the flight. It sounds like someone who actually ate there, not a
+brochure.
 
 ## How it works
 
